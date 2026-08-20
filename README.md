@@ -84,7 +84,3 @@ It controls:
 - tail joint 2
 
 It receives positive reward for reducing its distance to the button and a large bonus for touching it. It gets small penalties for wasting movement and hitting the tank walls.
-
-## Next upgrades
-
-Good next steps are adding obstacles, a third tail joint, currents, energy usage, multiple buttons, or moving this into a 3D physics engine such as PyBullet.
